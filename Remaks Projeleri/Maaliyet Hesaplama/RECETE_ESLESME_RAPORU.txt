@@ -1,0 +1,328 @@
+Eski maliyet Excel'lerinden ürün kartlarına aktarılan reçeteler
+✓ = aktarıldı, ≈ = adı farklı / en yakın Excel bloğu (TAHMİNİ, ürün kartında ⚠ ile işaretli), – = Excel'deki blok boş/eksik olduğu için aktarılmadı
+
+✓  2 Kapaklı 3 Bölmeli Ayakkabılık  ←  3 BÖLMELİ AYAKKABILIK  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A981]
+✓  2 Kapaklı 4 Raflı Ayakkabılık  ←  4 BÖLMELİ AYAKKABILIK  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A996]
+–  3 Raflı Metal Ayakkabılık: Excel bloğu eksik/boş (3 RAFLI METAL AYAKKABILIK) → reçete girilmedi
+–  5 Raflı Metal Ayakkabılık: Excel bloğu eksik/boş (5 RAFLI METAL AYAKKABILIK) → reçete girilmedi
+✓  Basic 2 Kapaklı 2 Bölmeli Ayakkabılık  ←  Basics renkli  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A908]  (diğer adaylar: Basics)
+✓  90 cm Tek Çekmece 2 Kapaklı Banyo Dolabı  ←  Remaks Tek Çekmece 2 Kapaklı Çok Amaçlı Dolap - Beyaz (90 CM)  [11_Remaks Maliyet ÇOK AMAÇLI DOLAPLAR+SEPETLİLER.xlsx › ÇOK AMAÇLI DOLAPLAR 2024 › L53]
+✓  Aynalı Banyo Dolabı  ←  AYNALI BANYO DOLABI  [Maliyet PORTMANTO- BANYO DOLAPLARI.xlsx › ÇAMAŞIR MAKİNESİ DOLABI › A64]
+✓  Esila Makina Üstü Banyo Dolabı  ←  ESİLA MAKİNE ÜSTÜ DOLAP  [Maliyet PORTMANTO- BANYO DOLAPLARI.xlsx › ÇAMAŞIR MAKİNESİ DOLABI › A1]  (diğer adaylar: Remaks Esiia, Makina Üstü Dolap, Banyo Dolabı, Çamaşır Dolabı, Havlu Dolabı, Kapaklı Dolap - Beyaz)
+✓  Life Aynalı Banyo Dolabı  ←  LİFE  [10_Remaks Maliyet BANYO DOLAPLARI_z.xlsx › BANYO DOLAPLARI 2024 › A47]
+✓  Makina Üstü Kapaklı Banyo Dolabı  ←  MAKİNE ÜSTÜ DOLAP  [Maliyet PORTMANTO- BANYO DOLAPLARI.xlsx › ÇAMAŞIR MAKİNESİ DOLABI › A16]  (diğer adaylar: Remaks Makina Üstü Dolap, Banyo Dolabı, Çamaşır Dolabı, Havlu Dolabı, Kapaklı Dolap - Beyaz)
+✓  Balneo Aynalı Banyo Dolabı  ←  BALNEO  [10_Remaks Maliyet BANYO DOLAPLARI_z.xlsx › BANYO DOLAPLARI 2024 › L47]
+✓  Solvo Çamaşır Makinesi Dolabı  ←  SOLVO KURUTMALIK APARATI  [Maliyet PORTMANTO- BANYO DOLAPLARI.xlsx › ÇAMAŞIR MAKİNESİ DOLABI › A186]
+✓  Sundra Çamaşır Makinesi Dolabı  ←  SUNDRA METAL KURUTMALIK  [Maliyet PORTMANTO- BANYO DOLAPLARI.xlsx › ÇAMAŞIR MAKİNESİ DOLABI › A155]
+✓  Terek Dekoratif Duvar Rafı  ←  Terek Remaks Dekoratif Duvar Rafı Siyah  [10_Remaks Maliyet BANYO DOLAPLARI_z.xlsx › BANYO DOLAPLARI 2024 › A19]
+✓  3'lü Duvar Rafı  ←  Terek Remaks 3Lü Duvar Rafı Tüm Renkler  [10_Remaks Maliyet BANYO DOLAPLARI_z.xlsx › BANYO DOLAPLARI 2024 › A34]
+✓  Pratik 3 Raflı Elbise Dolabı  ←  GÜLSE  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › ASKILIK-AYAKKABILIK METAL › A175]  (diğer adaylar: Remaks Pratik 3 Raflı Elbise Dolabı - Beyaz GÜLSE)
+✓  Moda Açık Elbise Dolabı  ←  MODA PORTMANTO-BEYAZ  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › ASKILIK-AYAKKABILIK METAL › A132]
+✓  Tarz Açık Elbise Dolabı  ←  TARZ PORTMANTO-BEYAZ  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › ASKILIK-AYAKKABILIK METAL › A147]
+✓  Still Ayaklı Elbise Askısı  ←  STİLL PORTMANTO-BEYAZ  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › ASKILIK-AYAKKABILIK METAL › A162]
+✓  Jüpiter Raflı Konfeksiyon Askısı  ←  JÜPİTER  [Maliyet PORTMANTO- ASKILIK.xlsx › PORTMANTO › A1040]
+✓  Plastik Ayaklı Metal Konfeksiyon Askısı  ←  EŞEK  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › ASKILIK-AYAKKABILIK METAL › A80]
+✓  Vega Portmanto  ←  VEGA  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › ASKILIK-AYAKKABILIK METAL › A21]
+✓  Hook Aynalı Vestiyer Portmanto  ←  HOOK BEYAZ  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A967]
+✓  Plus Aynalı Vestiyer Ayakkabılık  ←  PLUS BEYAZ  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A937]  (diğer adaylar: PLUS RENKLİ)
+✓  Royal Vestiyer Ayakkabılık Portmanto  ←  ROYAL 90  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A882]  (diğer adaylar: ROYAL 90 RENKLER)
+✓  Rose Vestiyer Duvar Askısı  ←  ROSE  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A925]  (diğer adaylar: ROSE RENKLİ)
+✓  Queen Aynalı Vestiyer Ayakkabılık  ←  Vestiyer Remaks QUEEN Portmanto Beyaz  [Maliyet PORTMANTO- ASKILIK.xlsx › PORTMANTO › A713]  (diğer adaylar: Vestiyer Remaks QUEEN Portmanto RENKLİ)
+✓  Crown Vestiyer Ayakkabılık Portmanto  ←  Vestiyer Remaks CROWN Portmanto RENKLİ  [1_Remaks Maliyet PORTMANTO- ASKILIK OKELF_Z.xlsx › PORTMANTO 07 05 2025 › O652]
+✓  Ada Portmanto  ←  Vestiyer Remaks Ada Portmanto Beyaz  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A1]  (diğer adaylar: Vestiyer Remaks Ada Portmanto Renkli)
+✓  Alaçatı Portmanto  ←  Vestiyer Remaks Alaçatı Portmanto (Beyaz)  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A57]  (diğer adaylar: Vestiyer Remaks Alaçatı Portmanto Renkli)
+✓  Foça Portmanto  ←  Vestiyer Remaks Foça Portmanto Beyaz  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A502]  (diğer adaylar: Vestiyer Remaks Foça Portmanto RENKLİ)
+✓  Selçuk Portmanto  ←  Vestiyer Remaks Selçuk Portmanto Beyaz  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A130]  (diğer adaylar: Vestiyer Remaks Selçuk Portmanto RENKLİ)
+✓  Urla Portmanto  ←  Vestiyer Remaks Urla Portmanto Beyaz  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A590]  (diğer adaylar: Vestiyer Remaks Urla Portmanto RENKLİ)
+✓  Yalı Portmanto  ←  Vestiyer Remaks Yalı Portmanto Beyaz-  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A622]  (diğer adaylar: Vestiyer Remaks Yalı Portmanto RENKLİ)
+✓  Çeşme Portmanto  ←  Vestiyer Remaks Çeşme Portmanto Beyaz  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A546]  (diğer adaylar: Vestiyer Remaks Çeşme Portmanto RENKLİ)
+✓  Şirince Portmanto  ←  Vestiyer Remaks Şirince Portmanto Beyaz  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A173]  (diğer adaylar: Vestiyer Remaks Şirince Portmanto RENKLİ)
+✓  Akasya Portmanto Takımı  ←  Remaks Akasya Vestiyer Portmanto Takımı - Beyaz  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A98]  (diğer adaylar: Remaks Akasya Vestiyer Portmanto Takımı - RENKLİ)
+✓  Defne Portmanto Takımı  ←  Remaks Defne Vestiyer Portmanto Takımı - Beyaz  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A377]  (diğer adaylar: Remaks Defne Vestiyer Portmanto Takımı - RENKLİ)
+✓  Manolya Portmanto Takımı  ←  Remaks Manolya Vestiyer Portmanto Takımı - Beyaz  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A203]  (diğer adaylar: Remaks Manolya Vestiyer Portmanto Takımı - RENKLİ)
+✓  Menekşe Portmanto Takımı  ←  Remaks Menekşe Vestiyer Portmanto Takımı - Beyaz  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A317]  (diğer adaylar: Remaks Menekşe Vestiyer Portmanto Takımı - RENKLİ)
+✓  Nilüfer Portmanto Takımı  ←  Remaks Nilüfer Vestiyer Portmanto Takımı - Beyaz  [1_Remaks Maliyet PORTMANTO- ASKILIK OKELF_Z.xlsx › PORTMANTO 07 05 2025 › A391]
+✓  Orkide Vestiyer Portmanto Takımı  ←  Remaks Orkide Vestiyer Portmanto Takımı - Beyaz  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A262]  (diğer adaylar: Remaks Orkide Vestiyer Portmanto Takımı - RENKLİ)
+✓  Papatya Portmanto Takımı  ←  Remaks Papatya Vestiyer Portmanto Takımı - Beyaz  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A297]  (diğer adaylar: Remaks Papatya Vestiyer Portmanto Takımı - RENKLİ)
+✓  Yonca Portmanto Takımı  ←  Remaks Yonca Vestiyer Portmanto Takımı - Beyaz  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A455]  (diğer adaylar: Remaks Yonca Vestiyer Portmanto Takımı - RENKLİ)
+✓  10 Raflı Kitaplık  ←  10 RAFLI KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A73]
+✓  3 Raflı Metal Kitaplık  ←  3 RAFLI METAL KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A32]
+✓  4 Raflı Metal Kitaplık  ←  4 RAFLI METAL KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A17]
+✓  5 Raflı Metal Kitaplık 160 cm  ←  5 RAFLI METAL KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A1]
+✓  5 Raflı Metal Kitaplık  ←  5 RAFLI METAL KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A1]
+✓  5 Raflı Metal Dar Kitaplık  ←  METAL DAR KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A418]
+✓  5 Raflı Metal Large Kitaplık  ←  LARGE METAL KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A264]
+✓  Lilly 6 Raflı Kitaplık  ←  LİLY 6 RAFLI KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A225]
+✓  XL 6 Raflı Kitaplık  ←  XL 6 RAFLI KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A251]
+✓  Sirena 2 Raflı Asimetrik Kitaplık  ←  ASİMETRİK 2 RAFLI KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A199]
+✓  Mano 3 Raflı Asimetrik Kitaplık  ←  ASİMETRİK 3 RAFLI KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A186]
+✓  Kadu 4 Raflı Asimetrik Kitaplık  ←  ASİMETRİK 4 RAFLI KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A173]
+✓  Lione 5 Raflı Asimetrik Kitaplık  ←  ASİMETRİK 5 RAFLI KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A160]
+✓  Datça 3 Raflı Metal Köşe Raf  ←  DATÇA 3 RAFLI KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A404]
+✓  Datça 4 Raflı Metal Köşe Raf  ←  DATÇA 4 RAFLI KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A387]
+✓  Datça 5 Raflı Metal Köşe Raf  ←  DATÇA 5 RAFLI KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A373]
+✓  Datça 6 Raflı Metal Köşe Raf (180 cm)  ←  DATÇA 6 RAFLI KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A358]
+✓  Deniz 5 Raf 2 Kapaklı Kitaplık  ←  DENİZ KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A294]
+✓  Lina 5 Raf 2 Kapaklı Kitaplık  ←  LİNA KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A310]
+✓  Moli 5 Raf 4 Kapaklı Kitaplık  ←  MOLİ KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A342]
+✓  Segara 5 Raf 3 Kapaklı Kitaplık  ←  SEGARE KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A326]
+✓  Dilek Kitaplık  ←  DİLEK KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A97]  (diğer adaylar: Dilek Kitaplık Beyaz)
+✓  Hibrit 12 Raflı Metal Kitaplık  ←  HİBRİT KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A431]
+✓  Voya 8 Raflı Zikzak Kitaplık  ←  ZİKZAK KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A131]
+✓  Arzu Çalışma Masası  ←  ARZU ÇALIŞMA MASASI  [Maliyet ÇALIŞMA MASASI.xlsx › ÇALIŞMA MASASI › A1]
+✓  Ram Bilgisayar Masası  ←  RAM ÇALIŞMA MASASI  [Maliyet ÇALIŞMA MASASI.xlsx › ÇALIŞMA MASASI › A31]
+✓  Tower Bilgisayar Masası  ←  TOWER ÇALIŞMA MASASI  [Maliyet ÇALIŞMA MASASI.xlsx › ÇALIŞMA MASASI › A46]
+✓  Small Çalışma Masası  ←  SMALL ÇALIŞMA MASASI  [Maliyet ÇALIŞMA MASASI.xlsx › ÇALIŞMA MASASI › A93]
+✓  Bilgisayar Laptop Masası  ←  PC ÇALIŞMA MASASI  [Maliyet ÇALIŞMA MASASI.xlsx › ÇALIŞMA MASASI › A63]
+✓  Elit Metal Ayaklı Komodin  ←  Remaks Elit Metal Ayaklı Komodin - Beyaz  [8_Remaks Maliyet KOMODİN(691).xlsx › KOMODİNLER 2024 › A1]  (diğer adaylar: Remaks Elit Metal Ayaklı Komodin - Renkli)
+✓  Komot Trend Komodin  ←  Komot Remaks Trend Komodin - Klapa Renkli  [8_Remaks Maliyet KOMODİN(691).xlsx › KOMODİNLER 2024 › L27]  (diğer adaylar: Komot Remaks Trend Komodin - Beyaz)
+✓  Retro Komodin  ←  Remaks Retro Komodin - Beyaz  [8_Remaks Maliyet KOMODİN(691).xlsx › KOMODİNLER 2024 › A14]  (diğer adaylar: Remaks Retro Komodin - Renkli)
+✓  Akyaka Kahve Köşesi Mutfak Bangosu  ←  AKYAKA METAL KAHVE KÖŞESİ  [Maliyet ÇOK AMAÇLI DOLAP.xlsx › ÇOK AMAÇLI DOLAPLAR › A303]
+✓  Selimiye Kahve Köşesi Mutfak Standı  ←  SELİMİYE METAL KAHVE KÖŞESİ  [Maliyet ÇOK AMAÇLI DOLAP.xlsx › ÇOK AMAÇLI DOLAPLAR › A338]
+✓  Heybeli Kahve Köşesi Mutfak Standı  ←  HEYBELİ METAL KAHVE KÖŞESİ  [Maliyet ÇOK AMAÇLI DOLAP.xlsx › ÇOK AMAÇLI DOLAPLAR › A320]
+✓  90 cm Kahve Köşesi Dolabı  ←  90 lık kahve köşesi  [Maliyet ÇOK AMAÇLI DOLAP.xlsx › ÇOK AMAÇLI DOLAPLAR › A31]
+✓  Elit Londra Orta Sehpa  ←  Remaks Elit Londra Orta Sehpa Orta Masa - Renkli  [9_Remaks Maliyet  SEHPALAR(692).xlsx › ORTA SEHPALAR 2024 › L85]  (diğer adaylar: Remaks Elit Londra Orta Sehpa Orta Masa - Beyaz)
+✓  Elit Orta Sehpa  ←  Remaks Elit Orta Sehpa - Renkli  [9_Remaks Maliyet  SEHPALAR(692).xlsx › ORTA SEHPALAR 2024 › L97]  (diğer adaylar: Remaks Elit Orta Sehpa - Beyaz)
+✓  Elit Paris Orta Sehpa  ←  Remaks Elit Paris Orta Sehpa Orta Masa - Renkli  [9_Remaks Maliyet  SEHPALAR(692).xlsx › ORTA SEHPALAR 2024 › L13]  (diğer adaylar: Remaks Elit Paris Orta Sehpa Orta Masa - Beyaz)
+✓  Elit Roma Orta Sehpa  ←  Remaks Elit Roma Orta Sehpa Orta Masa - Renkli  [9_Remaks Maliyet  SEHPALAR(692).xlsx › ORTA SEHPALAR 2024 › L49]  (diğer adaylar: Remaks Elit Roma Orta Sehpa Orta Masa - Beyaz)
+✓  Elit İstanbul Orta Sehpa  ←  Remaks Elit İstanbul Orta Sehpa Orta Masa - Renkli  [9_Remaks Maliyet  SEHPALAR(692).xlsx › ORTA SEHPALAR 2024 › L37]  (diğer adaylar: Remaks Elit İstanbul Orta Sehpa Orta Masa - Beyaz)
+✓  Londra Orta Sehpa  ←  Remaks Londra Orta Sehpa Orta Masa - Renkli  [9_Remaks Maliyet  SEHPALAR(692).xlsx › ORTA SEHPALAR 2024 › L73]  (diğer adaylar: Remaks Londra Orta Sehpa Orta Masa - Beyaz)
+✓  Paris Orta Sehpa  ←  Remaks Paris Orta Sehpa Orta Masa - Renkli  [9_Remaks Maliyet  SEHPALAR(692).xlsx › ORTA SEHPALAR 2024 › L1]  (diğer adaylar: Remaks Paris Orta Sehpa Orta Masa - Beyaz)
+✓  Roma Orta Sehpa  ←  Remaks Roma Orta Sehpa Orta Masa - Renkli  [9_Remaks Maliyet  SEHPALAR(692).xlsx › ORTA SEHPALAR 2024 › L61]  (diğer adaylar: Remaks Roma Orta Sehpa Orta Masa - Beyaz)
+✓  İstanbul Orta Sehpa  ←  Remaks İstanbul Orta Sehpa Orta Masa - Renkli  [9_Remaks Maliyet  SEHPALAR(692).xlsx › ORTA SEHPALAR 2024 › L25]  (diğer adaylar: Remaks İstanbul Orta Sehpa Orta Masa - Beyaz)
+✓  Londra Metal Ayaklı Orta Sehpa  ←  Londra Metal Ayaklı Orta Sehpa - RENKLİ (GOLD PVC)  [9_Remaks Maliyet YENİ ZİGON_z.xlsx › YENİ ORTA SEHPA 2024 › A100]  (diğer adaylar: Londra Metal Ayaklı Orta Sehpa - Beyaz (BEYAZ PVC), Londra Metal Ayaklı Orta Sehpa - Beyaz (GOLD PVC), Londra Metal Ayaklı Orta Sehpa - RENKLİ (BEYAZ PVC))
+✓  İstanbul Metal Ayaklı Orta Sehpa  ←  İstanbul Metal Ayaklı Orta Sehpa RENKLİ (GOLD PVC)  [9_Remaks Maliyet YENİ ZİGON_z.xlsx › YENİ ORTA SEHPA 2024 › A144]  (diğer adaylar: İstanbul Metal Ayaklı Orta Sehpa BEYAZ (BEYAZ PVC), İstanbul Metal Ayaklı Orta Sehpa BEYAZ (GOLD PVC), İstanbul Metal Ayaklı Orta Sehpa RENKLİ (BEYAZ PVC))
+✓  Yakamoz Metal Ayaklı Orta Sehpa  ←  YAKAMOZ ORTA SEHPA RENKLİ (GOLD PVC)  [9_Remaks Maliyet YENİ ZİGON_z.xlsx › YENİ ORTA SEHPA 2024 › A12]  (diğer adaylar: YAKAMOZ ORTA SEHPA BEYAZ (BEYAZ PVC), YAKAMOZ ORTA SEHPA BEYAZ (GOLD PVC), YAKAMOZ ORTA SEHPA RENKLİ (BEYAZ PVC))
+✓  Barcelona Fiskos Yan Sehpa  ←  Remaks Barcelona Fiskos Çay Sehpası Yan Sehpa Servis Sehpası Saksılık - Beyaz  [9_Remaks Maliyet  SEHPALAR(692).xlsx › ZİGON VE YAN SEHPA DÜZELT › A99]
+✓  Bayrak 3'lü Zigon Sehpa  ←  Remaks Bayrak 3'lü Zigon Sehpa Çay Sehpası - Renkli  [9_Remaks Maliyet  SEHPALAR(692).xlsx › ZİGON VE YAN SEHPA DÜZELT › L15]  (diğer adaylar: Remaks Bayrak 3'lü Zigon Sehpa Çay Sehpası - Beyaz)
+✓  Bayrak Metal Ayaklı 3'lü Zigon Sehpa  ←  BAYRAK METAL AYAK RENKLİ  [9_Remaks Maliyet YENİ ZİGON_z.xlsx › YENİ ZİGON 2024 › A287]
+✓  Elit 3'lü Yuvarlak Zigon Sehpa  ←  Remaks Elit 3'lü Yuvarlak Zigon Sehpa - Renkli  [9_Remaks Maliyet  SEHPALAR(692).xlsx › ZİGON VE YAN SEHPA DÜZELT › L85]  (diğer adaylar: Remaks Elit 3'lü Yuvarlak Zigon Sehpa - Beyaz)
+✓  Elit 3'lü Üçgen Zigon Sehpa  ←  Remaks Elit 3'lü Üçgen Zigon Sehpa ve Servis Sehpası - Renkli  [9_Remaks Maliyet  SEHPALAR(692).xlsx › ZİGON VE YAN SEHPA DÜZELT › L71]  (diğer adaylar: Remaks Elit 3'lü Üçgen Zigon Sehpa ve Servis Sehpası - Beyaz)
+✓  Kare Metal Ayaklı 3'lü Zigon Sehpa  ←  KARE METAL AYAK RENKLİ (GOLD PVC)  [9_Remaks Maliyet YENİ ZİGON_z.xlsx › YENİ ZİGON 2024 › A232]  (diğer adaylar: KARE METAL AYAK BEYAZ (BEYAZ PVC), KARE METAL AYAK BEYAZ (GOLD PVC), KARE METAL AYAK RENKLİ (BEYAZ PVC))
+✓  Moon 3'lü Zigon Sehpa  ←  Remaks Moon 3'lü Zigon Sehpa Servis Sehpası - Renkli  [9_Remaks Maliyet  SEHPALAR(692).xlsx › ZİGON VE YAN SEHPA DÜZELT › L1]  (diğer adaylar: Remaks Moon 3'lü Zigon Sehpa Servis Sehpası - Beyaz)
+✓  Moon Metal Ayaklı 3'lü Zigon Sehpa  ←  MOON METAL AYAK RENKLİ  [9_Remaks Maliyet YENİ ZİGON_z.xlsx › YENİ ZİGON 2024 › A298]
+✓  Retro 3'lü Zigon Sehpa  ←  Remaks Retro 3'lü Zigon Sehpa Yan Sehpa Servis Sehpası ve Çay Sehpası - Renkli  [9_Remaks Maliyet  SEHPALAR(692).xlsx › ZİGON VE YAN SEHPA DÜZELT › L57]  (diğer adaylar: Remaks Retro 3'lü Zigon Sehpa Yan Sehpa Servis Sehpası ve Çay Sehpası - Beyaz)
+✓  Retro 3'lü Üçgen Zigon Sehpa  ←  Remaks Retro 3'lü Üçgen Zigon Sehpa ve Servis Sehpası - Renkli  [9_Remaks Maliyet  SEHPALAR(692).xlsx › ZİGON VE YAN SEHPA DÜZELT › L29]  (diğer adaylar: Remaks Retro 3'lü Üçgen Zigon Sehpa ve Servis Sehpası - Beyaz)
+✓  Yuvarlak Metal Ayaklı 3'lü Zigon Sehpa  ←  YUVARLAK METAL AYAK RENKLİ  [9_Remaks Maliyet YENİ ZİGON_z.xlsx › YENİ ZİGON 2024 › A276]
+✓  Üçgen Metal Ayaklı 3'lü Zigon Sehpa  ←  ÜÇGEN METAL AYAK RENKLİ  [9_Remaks Maliyet YENİ ZİGON_z.xlsx › YENİ ZİGON 2024 › A265]
+✓  Elit TV Sehpası  ←  ELİT TV SEHPASI  [Maliyet TV SEHPASI.xlsx › TV SHPASI › A16]  (diğer adaylar: Remaks Elit Tv Sehpası - Beyaz, Remaks Elit Tv Sehpası - Renkli)
+–  Jattebo 160 cm TV Ünitesi Seti: Excel bloğu eksik/boş (JATTEBO TV SEHPASI) → reçete girilmedi
+✓  Jolie 120 cm Metal TV Sehpası  ←  JOLİE TV SEHPASI  [Maliyet TV SEHPASI.xlsx › TV SHPASI › A48]
+✓  Meryem TV Sehpası  ←  MERYEM TV SEHPASI  [Maliyet TV SEHPASI.xlsx › TV SHPASI › A30]  (diğer adaylar: Remaks Meryem Tv Sehpası - Beyaz, Remaks Meryem Tv Sehpası - RENKLİ)
+✓  Retro TV Sehpası  ←  RETRO TV SEHPASI  [Maliyet TV SEHPASI.xlsx › TV SHPASI › A1]  (diğer adaylar: Remaks Retro Tv Sehpası Ünitesi - Beyaz, Remaks Retro Tv Sehpası Ünitesi - Renkli)
+✓  Bambi Çocuk Aktivite Masası (2 Sandalyeli)  ←  BAMBİ ÇİFT SANDALYE BEYAZ  [12_Remaks Maliyet ÇOCUK AKTİVİTE_z.xlsx › ÇOCUK AKTİVİTE 2024 › A1]
+✓  Buğlem Çocuk Aktivite Masası (1 Sandalyeli)  ←  BUĞLEM TEK SANDALYE  [12_Remaks Maliyet ÇOCUK AKTİVİTE_z.xlsx › ÇOCUK AKTİVİTE 2024 › A13]
+✓  Panda Çocuk Aktivite Masası (1 Sandalyeli)  ←  PANDA  [12_Remaks Maliyet ÇOCUK AKTİVİTE_z.xlsx › ÇOCUK AKTİVİTE 2024 › A49]
+✓  Yuvarlak Çocuk Aktivite Masası (3 Sandalyeli)  ←  YUVARLAK BEYAZ SANDALYE  [12_Remaks Maliyet ÇOCUK AKTİVİTE_z.xlsx › ÇOCUK AKTİVİTE 2024 › A37]
+✓  4 Sepetli Oyuncak Dolabı  ←  4 sepetli dolap  [Maliyet ÇOK AMAÇLI DOLAP.xlsx › ÇOK AMAÇLI DOLAPLAR › A170]  (diğer adaylar: Remaks 4 Sepetli Oyuncak Dolabı Çok Amaçlı Dolap - Tüm Renkler)
+✓  6 Sepetli Oyuncak Dolabı  ←  6 sepetli dolap  [Maliyet ÇOK AMAÇLI DOLAP.xlsx › ÇOK AMAÇLI DOLAPLAR › A186]  (diğer adaylar: Remaks 6 Sepetli Oyuncak Dolabı Çok Amaçlı Dolap - Tüm Renkler)
+✓  8 Sepetli Oyuncak Dolabı  ←  8 sepetli dolap  [Maliyet ÇOK AMAÇLI DOLAP.xlsx › ÇOK AMAÇLI DOLAPLAR › A202]  (diğer adaylar: Remaks 8 Sepetli Oyuncak Dolabı Çok Amaçlı Dolap - Tüm Renkler)
+✓  9 Sepetli Oyuncak Dolabı  ←  9 sepetli dolap  [Maliyet ÇOK AMAÇLI DOLAP.xlsx › ÇOK AMAÇLI DOLAPLAR › A217]  (diğer adaylar: Remaks 9 Sepetli Oyuncak Dolabı Çok Amaçlı Dolap - Tüm Renkler)
+✓  Feline 10 Sepetli Oyuncak Dolabı  ←  FELİNE 10 SEPETLİ  [Maliyet ÇOK AMAÇLI DOLAP.xlsx › ÇOK AMAÇLI DOLAPLAR › A248]
+✓  Feline 5 Sepetli Oyuncak Dolabı  ←  FELİNE 5 SEPETLİ DOLAP  [Maliyet ÇOK AMAÇLI DOLAP.xlsx › ÇOK AMAÇLI DOLAPLAR › A232]
+✓  Sinous 9 Sepetli Oyuncak Dolabı  ←  SİNOUS 9 SEPETLİ  [Maliyet ÇOK AMAÇLI DOLAP.xlsx › ÇOK AMAÇLI DOLAPLAR › A284]
+✓  110 cm 2 Kapaklı Çok Amaçlı Dolap  ←  110 Cm 2 Kapaklı Çok Amaçlı Dolap - Beyaz  [Maliyet ÇOK AMAÇLI DOLAP.xlsx › ÇOK AMAÇLI DOLAPLAR › A1]  (diğer adaylar: Remaks 110 Cm 2 Kapaklı Çok Amaçlı Dolap - Renkli)
+✓  8 Raflı Çok Amaçlı Dolap  ←  Remaks 8 Raflı Çok Amaçlı Dolap - Beyaz  [11_Remaks Maliyet ÇOK AMAÇLI DOLAPLAR+SEPETLİLER.xlsx › ÇOK AMAÇLI DOLAPLAR 2024 › A146]  (diğer adaylar: Remaks 8 Raflı Çok Amaçlı Dolap - Renkli)
+✓  Efes 8 Raflı 2 Kapaklı Çok Amaçlı Dolap  ←  Remaks Efes 8 Raflı 2 Kapaklı Çok Amaçlı Boy Dolabı bz  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A866]
+✓  Konak 6 Raflı Tek Kapaklı Çok Amaçlı Dolap  ←  Remaks Konak 6 Raflı Tek Kapaklı Çok Amaçlı Boy Dolabı Beyaz  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A850]
+✓  Çok Amaçlı Set Altı Dolap  ←  Çok Amaçlı Set Altı Dolap-Beyaz  [Maliyet ÇOK AMAÇLI DOLAP.xlsx › ÇOK AMAÇLI DOLAPLAR › A17]  (diğer adaylar: Remaks Çok Amaçlı Set Altı Dolap Mutfak Mikrodalga Fırın Dolabı - Beyaz)
+✓  Large 5 Raflı Kitaplık  ←  LARGE METAL KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A264]
+✓  15 Raflı Kitaplık  ←  Remaks 15 Raflı Kitaplık - Beyaz  [6_Remaks Maliyet KİTAPLIKLAR_z.xlsx › KİTAPLIK ESKİ › AE50]
+✓  Elit Yan Sehpa  ←  Remaks Elit Yan Sehpa - Beyaz  [9_Remaks Maliyet  SEHPALAR(692).xlsx › ZİGON VE YAN SEHPA DÜZELT › A111]
+✓  Retro Yan Sehpa  ←  Remaks Retro Yan Sehpa - Beyaz  [9_Remaks Maliyet  SEHPALAR(692).xlsx › ZİGON VE YAN SEHPA DÜZELT › A126]
+≈  Neptün Retro Komodin  ←  A- AYAK NEPTÜN BEYAZ (BEYAZ PVC)  [9_Remaks Maliyet YENİ ZİGON_z.xlsx › YENİ ZİGON 2024 › A155]
+≈  Deniz Plus Kitaplık  ←  Remaks Deniz Kitaplık Model 1 ANT GÖVDE/ ARNO KAPAK  [6_Remaks Maliyet KİTAPLIKLAR_z.xlsx › KİTAPLIKLAR 2024 › L221]
+≈  Lilly Plus Kitaplık  ←  Remaks Deniz Kitaplık Model 2 ANT GÖVDE/ ARNO KAPAK  [6_Remaks Maliyet KİTAPLIKLAR_z.xlsx › KİTAPLIKLAR 2024 › L236]
+≈  Zen Kitaplık  ←  Remaks Deniz Kitaplık Model 3 ANT GÖVDE/ ARNO KAPAK  [6_Remaks Maliyet KİTAPLIKLAR_z.xlsx › KİTAPLIKLAR 2024 › A251]
+≈  Belek 2 Raflı Asimetrik Kitaplık  ←  ASİMETRİK 2 RAFLI KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A199]
+≈  Gizmo 5 Raflı Geniş Metalli Kitaplık  ←  LARGE METAL KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A264]
+≈  4 Raflı Kitaplık  ←  LİLY 4 RAFLI KİTAPLIK  [Maliyet KİTAPLIK.xlsx › KİTAPLIK › A212]
+≈  Lilly 12 Raflı Kitaplık  ←  Remaks Lilly Kitaplık 60 cm Beyaz  [6_Remaks Maliyet KİTAPLIKLAR_z.xlsx › KİTAPLIKLAR 2024 › A207]
+≈  Lilly 18 Raflı Kitaplık  ←  Remaks XL Kitaplık 90 cm Beyaz  [6_Remaks Maliyet KİTAPLIKLAR_z.xlsx › KİTAPLIKLAR 2024 › L207]
+≈  XXL 12 Raflı 180 cm Kitaplık  ←  Remaks XL Kitaplık 90 cm Beyaz  [6_Remaks Maliyet KİTAPLIKLAR_z.xlsx › KİTAPLIKLAR 2024 › L207]
+≈  Aynalı Kapaklı Çamaşır Makinesi Dolabı  ←  BALNEO MAKİNE ÜSTÜ DOLAP  [Maliyet PORTMANTO- BANYO DOLAPLARI.xlsx › ÇAMAŞIR MAKİNESİ DOLABI › A32]
+≈  Çamaşır Makinesi Üstü Banyo Dolabı  ←  LİFE MAKİNE ÜSTÜ DOLAP  [Maliyet PORTMANTO- BANYO DOLAPLARI.xlsx › ÇAMAŞIR MAKİNESİ DOLABI › A48]
+≈  Çamaşır Makinesi Üstü 2 Raflı Düzenleyici  ←  65LİK RAFLI ÇAMAŞIR MAKİNESİ DOLABI  [Maliyet PORTMANTO- BANYO DOLAPLARI.xlsx › ÇAMAŞIR MAKİNESİ DOLABI › A98]
+≈  Helena 2 Raflı Çamaşır Makinesi Dolabı  ←  65LİK RAFLI ÇAMAŞIR MAKİNESİ DOLABI  [Maliyet PORTMANTO- BANYO DOLAPLARI.xlsx › ÇAMAŞIR MAKİNESİ DOLABI › A98]
+≈  Çamaşır Makinesi Üstü Rafsız Düzenleyici  ←  65LİK RAFSIZ ÇAMAŞIR MAKİNESİ DOLABI  [Maliyet PORTMANTO- BANYO DOLAPLARI.xlsx › ÇAMAŞIR MAKİNESİ DOLABI › A82]
+≈  Çamaşır Makinesi Üstü Düzenleyici ve Koruyucu  ←  65LİK RAFSIZ ÇAMAŞIR MAKİNESİ DOLABI  [Maliyet PORTMANTO- BANYO DOLAPLARI.xlsx › ÇAMAŞIR MAKİNESİ DOLABI › A82]
+≈  Saroz Çamaşır Makinesi Üstü Raf  ←  65LİK RAFSIZ ÇAMAŞIR MAKİNESİ DOLABI  [Maliyet PORTMANTO- BANYO DOLAPLARI.xlsx › ÇAMAŞIR MAKİNESİ DOLABI › A82]
+≈  Sophia Çamaşır Makinesi Üstü Raf  ←  65LİK RAFSIZ ÇAMAŞIR MAKİNESİ DOLABI  [Maliyet PORTMANTO- BANYO DOLAPLARI.xlsx › ÇAMAŞIR MAKİNESİ DOLABI › A82]
+≈  Çok Amaçlı Rafsız Çamaşır Makinesi Dolabı  ←  90LIK RAFSIZ ÇAMAŞIR MAKİNESİ DOLABI  [Maliyet PORTMANTO- BANYO DOLAPLARI.xlsx › ÇAMAŞIR MAKİNESİ DOLABI › A118]
+≈  Selena Rafsız Çamaşır Makinesi Dolabı  ←  90LIK RAFSIZ ÇAMAŞIR MAKİNESİ DOLABI  [Maliyet PORTMANTO- BANYO DOLAPLARI.xlsx › ÇAMAŞIR MAKİNESİ DOLABI › A118]
+≈  Iboda 3 Raflı Çamaşır Makinesi Dolabı  ←  90LIK RAFLI ÇAMAŞIR MAKİNESİ DOLABI  [Maliyet PORTMANTO- BANYO DOLAPLARI.xlsx › ÇAMAŞIR MAKİNESİ DOLABI › A135]
+≈  Çamaşır Makinesi Üstü Çok Raflı Metal Dolap  ←  90LIK RAFLI ÇAMAŞIR MAKİNESİ DOLABI  [Maliyet PORTMANTO- BANYO DOLAPLARI.xlsx › ÇAMAŞIR MAKİNESİ DOLABI › A135]
+≈  Demre Kahve Köşesi Dolabı  ←  120 lik Kahve Köşesi  [Maliyet ÇOK AMAÇLI DOLAP.xlsx › ÇOK AMAÇLI DOLAPLAR › A51]
+≈  Barista Kahve Köşesi Dolabı  ←  120LİK KAHVE KÖŞESİ + DUVAR RAFI  [Maliyet ÇOK AMAÇLI DOLAP.xlsx › ÇOK AMAÇLI DOLAPLAR › A106]
+≈  Mocha Kahve Köşesi Dolabı  ←  90LIK KAHVE KÖŞESİ +DUVAR RAFI  [Maliyet ÇOK AMAÇLI DOLAP.xlsx › ÇOK AMAÇLI DOLAPLAR › A72]
+≈  Loya 120 cm Banyo Dolabı Üst Modülü  ←  120LİK KAHVE KÖŞESİ ÜST MODÜL  [Maliyet ÇOK AMAÇLI DOLAP.xlsx › ÇOK AMAÇLI DOLAPLAR › A154]
+≈  Santa 90 cm Banyo Dolabı Üst Modülü  ←  90LIK KAHVE KÖŞESİ ÜST MODÜL  [Maliyet ÇOK AMAÇLI DOLAP.xlsx › ÇOK AMAÇLI DOLAPLAR › A139]
+≈  Bole 90 cm Ofis Evrak Üst Modülü  ←  90LIK KAHVE KÖŞESİ ÜST MODÜL  [Maliyet ÇOK AMAÇLI DOLAP.xlsx › ÇOK AMAÇLI DOLAPLAR › A139]
+≈  Nora Ofis Evrak Üst Modülü  ←  90LIK KAHVE KÖŞESİ ÜST MODÜL  [Maliyet ÇOK AMAÇLI DOLAP.xlsx › ÇOK AMAÇLI DOLAPLAR › A139]
+≈  Besta 90 cm Set Altı Dolap  ←  Remaks Set Altı 2 Dolap - Ant Gövde Beyaz Kapak  [11_Remaks Maliyet ÇOK AMAÇLI DOLAPLAR+SEPETLİLER.xlsx › ÇOK AMAÇLI DOLAPLAR 2024 › A180]
+≈  Balos Set Altı Dolap  ←  Remaks Çekmeceli Set Altı Dolap - Beyaz  [11_Remaks Maliyet ÇOK AMAÇLI DOLAPLAR+SEPETLİLER.xlsx › ÇOK AMAÇLI DOLAPLAR 2024 › A109]
+≈  Çok Amaçlı Mutfak Dolabı  ←  Remaks 4 Kapaklı 2 Çekmeceli Mutfak Dolabı Banyo Dolabı Çok Amaçlı Dolap - Beyaz  [11_Remaks Maliyet ÇOK AMAÇLI DOLAPLAR+SEPETLİLER.xlsx › ÇOK AMAÇLI DOLAPLAR 2024 › A53]
+≈  Besta 90 cm Erzak Dolabı  ←  Remaks 4 Kapaklı Tek Çekmeceli Dolap - Beyaz  [11_Remaks Maliyet ÇOK AMAÇLI DOLAPLAR+SEPETLİLER.xlsx › ÇOK AMAÇLI DOLAPLAR 2024 › A74]
+≈  Merano 120 cm Erzak Dolabı  ←  Victory Kahve Dolabı- Ant Gövde Beyaz Kapak  [11_Remaks Maliyet ÇOK AMAÇLI DOLAPLAR+SEPETLİLER.xlsx › ÇOK AMAÇLI DOLAPLAR 2024 › L1]
+≈  Şelale Mutfak Dolabı  ←  Remaks Tek Kapaklı 5 Raflı Çok Amaçlı Boy Dolabı Beyaz  [11_Remaks Maliyet ÇOK AMAÇLI DOLAPLAR+SEPETLİLER.xlsx › ÇOK AMAÇLI DOLAPLAR 2024 › L74]
+≈  2 Kapaklı Çok Amaçlı Kiler Dolabı  ←  Mathilda Çok Amaçlı Dolap - Ant Gövde Arno Kapak  [11_Remaks Maliyet ÇOK AMAÇLI DOLAPLAR+SEPETLİLER.xlsx › ÇOK AMAÇLI DOLAPLAR 2024 › A30]
+≈  Fuga 2 Kapaklı Elbise Dolabı  ←  ZAMBAK 2 KAPILI BEYAZ  [4_Remaks Maliyet ZAMBAK SERİ.xlsx › ZAMBAK 2024 › A89]
+≈  Fuga 3 Kapaklı Elbise Dolabı  ←  ZAMBAK 3 KAPILI BEYAZ  [4_Remaks Maliyet ZAMBAK SERİ.xlsx › ZAMBAK 2024 › A45]
+≈  Bolive Duvara Monte Komodin  ←  ZAMBAK KOMODİN BEYAZ  [4_Remaks Maliyet ZAMBAK SERİ.xlsx › ZAMBAK 2024 › A263]
+≈  Sarmaşık Mutfak Masası  ←  Remaks Irmak Masa - Beyaz  [5_Remaks Maliyet MASALAR_z (1).xlsx › YEMEK MASALARI 2024 › A1]
+≈  Çocuk Aktivite Sandalyesi  ←  TWİTİ TEK SANDALYE  [12_Remaks Maliyet ÇOCUK AKTİVİTE_z.xlsx › ÇOCUK AKTİVİTE 2024 › A25]
+≈  Sinem TV Sehpası  ←  Remaks Gamze Tv Sehpası Beyaz  [7_Remaks Maliyet TV SEHPALARI_z.xlsx › TV SEHPA 2024 › A44]
+≈  Neoline 120 cm TV Ünitesi  ←  Duygu Tv Sepası / Siesta- Ceviz/Beyaz  [7_Remaks Maliyet TV SEHPALARI_z.xlsx › TV SEHPA 2024 › A63]
+≈  Dora Çalışma Masası  ←  BELLA ÇALIŞMA MASASI  [Maliyet ÇALIŞMA MASASI.xlsx › ÇALIŞMA MASASI › A77]
+≈  Vira Metal Ayaklı Çalışma Masası  ←  LEVEL ÇALIŞMA MASASI  [Maliyet ÇALIŞMA MASASI.xlsx › ÇALIŞMA MASASI › A16]
+≈  Metal Raflı Çalışma Masası  ←  SUDEM ÇALIŞMA MASASI RAFLI  [Maliyet ÇALIŞMA MASASI.xlsx › ÇALIŞMA MASASI › A119]
+≈  Lucca Raflı Çalışma Masası  ←  SMALL ÇALIŞMA MASASI RAFLI  [Maliyet ÇALIŞMA MASASI.xlsx › ÇALIŞMA MASASI › A106]
+≈  Plüton Portmanto  ←  Vestiyer Remaks KNIGHT Portmanto Beyaz  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A747]
+≈  Verona Metalli Askılıklı Vestiyer  ←  Vestiyer Remaks WALL Portmanto Beyaz  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › PORTMANTO › A798]
+≈  Dekoratif Metal Ayaklı Askılık (170 cm)  ←  STİL BEYAZ  [Maliyet PORTMANTO- ASKILIK.xlsx › ASKILIK › A32]
+≈  Ayaklı Askılık Vestiyer  ←  STİL BEYAZ  [Maliyet PORTMANTO- ASKILIK.xlsx › ASKILIK › A32]
+≈  Siyah Ayaklı Askılık  ←  STİL BEYAZ  [Maliyet PORTMANTO- ASKILIK.xlsx › ASKILIK › A32]
+≈  Loft Raflı Metal Ayaklı Askılık  ←  STİL BEYAZ  [Maliyet PORTMANTO- ASKILIK.xlsx › ASKILIK › A32]
+≈  Asvera Portatif Ayaklı Askılık  ←  BOZBURUN  [Maliyet PORTMANTO- ASKILIK -AYAKKABILIK.xlsx › ASKILIK-AYAKKABILIK METAL › A38]
+≈  Porto Metal Ayaklı Yuvarlak Orta Sehpa  ←  Roma Metal Ayaklı Orta Sehpa Beyaz (BEYAZ PVC)  [9_Remaks Maliyet YENİ ZİGON_z.xlsx › YENİ ORTA SEHPA 2024 › A67]
+≈  Pina Metalli İkili Yuvarlak Orta Sehpa  ←  Roma Metal Ayaklı Orta Sehpa Beyaz (Gold PVC)  [9_Remaks Maliyet YENİ ZİGON_z.xlsx › YENİ ORTA SEHPA 2024 › A45]
+≈  Bronte 3'lü Metal Zigon Sehpa  ←  YAKAMOZ ZİGON BEYAZ (BEYAZ PVC)  [9_Remaks Maliyet YENİ ZİGON_z.xlsx › YENİ ZİGON 2024 › A199]
+
+Excel'de olup sistemde karşılığı bulunamayan bloklar (Trendyol'da aktif ilanı yok ya da adı çok farklı):
+   10 Raflı Kitaplık Beyaz
+   3 RAFLI KİTAPLIK
+   3 RAFLI METAL AYAKKABILIK
+   3 Raflı Kitaplık Beyaz
+   3 Raflı Kitaplık Renkli
+   4 RAFLI METAL AYAKKABILIK
+   5 RAFLI KİTAPLIK
+   5 RAFLI METAL AYAKKABILIK
+   5 Raflı Kitaplık Beyaz
+   5 Raflı Kitaplık Renkli
+   A- AYAK DÜNYA BEYAZ (BEYAZ PVC)
+   A- AYAK DÜNYA BEYAZ (GOLD PVC)
+   A- AYAK DÜNYA RENKLİ (BEYAZ PVC)
+   A- AYAK DÜNYA RENKLİ (GOLD PVC)
+   A- AYAK JUPİTER BEYAZ (BEYAZ PVC)
+   A- AYAK JUPİTER BEYAZ (GOLD PVC)
+   A- AYAK JUPİTER RENKLİ (BEYAZ PVC)
+   A- AYAK JUPİTER RENKLİ (GOLD PVC)
+   A- AYAK MARS BEYAZ (BEYAZ PVC)
+   A- AYAK MARS BEYAZ (GOLD PVC)
+   A- AYAK MARS RENKLİ (BEYAZ PVC)
+   A- AYAK MARS RENKLİ (GOLD PVC)
+   A- AYAK NEPTÜN BEYAZ (GOLD PVC)
+   A- AYAK NEPTÜN RENKLİ (BEYAZ PVC)
+   A- AYAK NEPTÜN RENKLİ (GOLD PVC)
+   ARZU BEST- BEYAZ
+   ARZU BEST- RENKLİ
+   BELLA - BEYAZ
+   BELLA - RENKLİ
+   DOLAPLI ZİKZAK KİTAPLIK
+   Dolaplı Zikzak Kitaplık Beyaz
+   Dolaplı Zikzak Kitaplık Renkli
+   Duvara Monte Katlanır Masa 45*72 - Beyaz
+   Duvara Monte Katlanır Masa 45*72 - RENKLİ
+   Duvara Monte Katlanır Masa 90*60 - Beyaz
+   Duvara Monte Katlanır Masa 90*60 - RENKLİ
+   HİLAL
+   JATTEBO TV SEHPASI
+   LEVEL ÇALIŞMA - BEYAZ/MEŞE
+   LOFT
+   ONEBO TV SEHPASI
+   PC ÇALIŞMA
+   RAM ÇALIŞMA - BEYAZ/MEŞE
+   Remaks 2 Raflı Metal Portmanto Ayaklı Elbise Askısı Ve Konfeksiyon Askılık - Siyah
+   Remaks 3 raflı Metal Kitaplık - Beyaz
+   Remaks 3 raflı Metal Kitaplık - Ceviz
+   Remaks 3 raflı Metal Kitaplık - Meşe
+   Remaks 3 raflı Metal Kitaplık - Renkli
+   Remaks 3 raflı Metal Kitaplık - Siyah Mermer
+   Remaks 4 raflı Metal Kitaplık - Beyaz
+   Remaks 4 raflı Metal Kitaplık - Ceviz
+   Remaks 4 raflı Metal Kitaplık - Meşe
+   Remaks 4 raflı Metal Kitaplık - Renkli
+   Remaks 4 raflı Metal Kitaplık - Siyah Mermer
+   Remaks 5 raflı Metal Kitaplık - Beyaz
+   Remaks 5 raflı Metal Kitaplık - Ceviz
+   Remaks 5 raflı Metal Kitaplık - Meşe
+   Remaks 5 raflı Metal Kitaplık - Renkli
+   Remaks 5 raflı Metal Kitaplık - Siyah Mermer
+   Remaks Asimetrik 2 Kitaplık Beyaz
+   Remaks Asimetrik 2 Kitaplık Renkli
+   Remaks Asimetrik 3 Kitaplık Beyaz
+   Remaks Asimetrik 3 Kitaplık Renkli
+   Remaks Asimetrik 4 Kitaplık Beyaz
+   Remaks Asimetrik 4 Kitaplık Renkli
+   Remaks Asimetrik 5 Kitaplık Beyaz
+   Remaks Asimetrik 5 Kitaplık Renkli
+   Remaks Break Portmanto - Teak/Beyaz
+   Remaks Deniz Kitaplık Model 1 ANT GÖVDE/ A.ÇAM KAPAK
+   Remaks Deniz Kitaplık Model 2 ANT GÖVDE/ A.ÇAM KAPAK
+   Remaks Deniz Kitaplık Model 3 A.ÇAM GÖVDE/ BEYAZ KAPAK
+   Remaks Deniz Kitaplık Model 4 A.ÇAM GÖVDE/ ANT KAPAK
+   Remaks Deniz Kitaplık Model 4 ANT GÖVDE/ ARNO KAPAK
+   Remaks Elit 3'lü Yuvarlak Zigon Sehpa - Siyah mermer
+   Remaks Elit Yan Sehpa - Renkli
+   Remaks Gamze Tv Sehpası Renkli
+   Remaks Irmak Masa - RENKLİ
+   Remaks Lilly Kitaplık 60 cm Kısa Beyaz
+   Remaks Nilüfer Vestiyer Portmanto Takımı - RENKLİ
+   Remaks Okyanus Masa - Beyaz
+   Remaks Okyanus Masa - RENKLİ
+   Remaks Pratik Elbise Dolabı- Beyaz HİLAL
+   Remaks Retro 3'lü Yuvarlak Zigon Sehpa ve Servis Sehpası - Beyaz
+   Remaks Retro 3'lü Yuvarlak Zigon Sehpa ve Servis Sehpası - Renkli
+   Remaks Retro Yan Sehpa - Renkli
+   Remaks Set Altı 2 Dolap - Beyaz Gövde Arno Kapak
+   Remaks Set Altı 3 Dolap - Ant Gövde Beyaz Kapak
+   Remaks Set Altı 3 Dolap - Beyaz Gövde Arno Kapak
+   Remaks XL Kitaplık 90 cm Kısa Beyaz
+   Retro Orta Sehpa - Beyaz
+   Retro Orta Sehpa - Renkli
+   Roma Metal Ayaklı Orta Sehpa Renkli (BEYAZ PVC)
+   Roma Metal Ayaklı Orta Sehpa Renkli(Gold PVC)
+   SINGLE ÇALIŞMA - BEYAZ
+   SINGLE ÇALIŞMA - RENKLİ
+   SMALL - BEYAZ
+   SMALL - RENKLİ
+   SMALL METAL KİTAPLIK
+   STİL RENKLİ
+   SİNOUS KAPAKLI
+   TOWER ÇALIŞMA - MEŞE
+   Tekerlekli Katlanır Masa - Beyaz
+   Tekerlekli Katlanır Masa - RENKLİ
+   Vestiyer Remaks CROWN Portmanto Beyaz
+   Vestiyer Remaks KNIGHT Portmanto RENKLİ
+   Vestiyer Remaks Smart Portmanto Kapak Beyaz
+   Vestiyer Remaks Smart Portmanto Kapak Renkli
+   Vestiyer Remaks WALL Portmanto RENKLİ
+   Victory Kahve Dolabı- Beyaz Gövde Renkli Kapak
+   XL 4 RAFLI KİTAPLIK
+   YAKAMOZ ZİGON RENKLİ (BEYAZ PVC)
+   YAKAMOZ ZİGON RENKLİ (GOLD PVC)
+   YAKOMOZ ZİGON BEYAZ (GOLD PVC)
+   YUVARLAK AYNA
+   ZAMBAK 2 KAPILI KAPAK BEYAZ
+   ZAMBAK 2 KAPILI RENKLİ
+   ZAMBAK 3 KAPILI KAPAK BEYAZ
+   ZAMBAK 3 KAPILI RENKLİ
+   ZAMBAK 3LÜ ŞİFONYER BEYAZ
+   ZAMBAK 3LÜ ŞİFONYER KAPAK BEYAZ
+   ZAMBAK 3LÜ ŞİFONYER RENKLİ
+   ZAMBAK 4 KAPILI BEYAZ
+   ZAMBAK 4 KAPILI KAPAK BEYAZ
+   ZAMBAK 4 KAPILI RENKLİ
+   ZAMBAK 4LÜ ŞİFONYER BEYAZ
+   ZAMBAK 4LÜ ŞİFONYER KAPAK BEYAZ
+   ZAMBAK 4LÜ ŞİFONYER RENKLİ
+   ZAMBAK 5Lİ DAR ŞİFONYER BEYAZ
+   ZAMBAK 5Lİ DAR ŞİFONYER KAPAK BEYAZ
+   ZAMBAK 5Lİ DAR ŞİFONYER RENKLİ
+   ZAMBAK 5Lİ ŞİFONYER BEYAZ
+   ZAMBAK 5Lİ ŞİFONYER KAPAK BEYAZ
+   ZAMBAK 5Lİ ŞİFONYER RENKLİ
+   ZAMBAK KOMODİN KAPAK BEYAZ
+   ZAMBAK KOMODİN RENKLİ
+   Zikzak Kitaplık Beyaz
+   Zikzak Kitaplık Renkli

@@ -1,0 +1,4 @@
+- [Yan konulara takılma](feedback-yan-konulara-takilma.md) — fatura/yasal ayrıntılarda oyalanma, sistemi kur
+- [Geniş ekran ve sıra dışı tasarım](feedback-genis-ekran-tasarim.md) — yaklaşık 2500 px ekranda kontrol et, boş kenar bırakma
+- [Remaks e-ticaret projesi](project-remaks-eticaret.md) — demonte mobilya sitesi ve paneli; sitede örnek veri yok, ürünler masaüstü klasöründen gelir
+- [Temsili görsel yok](feedback-temsili-gorsel-yok.md) — vitrinde çizim değil gerçek ürün fotoğrafı

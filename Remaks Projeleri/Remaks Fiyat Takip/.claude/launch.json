@@ -1,0 +1,24 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "fiyat",
+      "runtimeExecutable": "C:\\Program Files\\nodejs\\node.exe",
+      "runtimeArgs": ["server/main.ts"],
+      "port": 4330
+    },
+    {
+      "name": "fiyat-demo",
+      "runtimeExecutable": "C:\\Program Files\\nodejs\\node.exe",
+      "runtimeArgs": ["server/main.ts", "--demo"],
+      "port": 4330
+    },
+    {
+      "name": "fiyat-demo-yan",
+      "runtimeExecutable": "C:\\Program Files\\nodejs\\node.exe",
+      "runtimeArgs": ["server/main.ts", "--demo"],
+      "env": { "PORT": "4331" },
+      "port": 4331
+    }
+  ]
+}

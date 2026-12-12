@@ -1,0 +1,2 @@
+- [Fiyat takip projesi](remaks-fiyat-takip.md) — stok koduna göre tek satır, 7 pazaryerinde fiyat görme/güncelleme, rekabet analizi; sipariş paneliyle ilişkisi
+- [Prapazar referansı](prapazar-referans.md) — rekabet penceresi alanları (min, basamak, max, puan, hariç mağaza, buybox < = >), ürün kartı + ilan çipleri; kullanım kolaylığı şikâyeti

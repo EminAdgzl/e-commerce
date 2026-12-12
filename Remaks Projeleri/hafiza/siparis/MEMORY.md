@@ -1,0 +1,13 @@
+- [Remaks pazaryerleri](remaks-marketplaces.md) — panel kapsamındaki yedi pazaryeri, entegratör yok
+- [Onay Bekliyor statüsü](remaks-onay-statusu.md) — ödeme değil sipariş statüsü; pazaryeri bazlı eşleme kararı
+- [Arayüz tercihi](remaks-arayuz-tercihi.md) — yoğun tasarım reddedildi; okunabilirlik, logolar, UI UX Pro Max
+- [İadeler](remaks-iade.md) — 5 pazaryerinde iade modülü canlı; pazaryeri iade API kuralları ve canlı bulgular
+- [Raporlama kararları](remaks-raporlama.md) — adet + ciro, elle stokla üretim planı, işlemdekiler sorusu
+- [Trendyol kargo değiştirme ve paket bölme](remaks-trendyol-kargo.md) — servisler, kodlar, canlı bulgular (retten sonra da 5 dk kilit); bölme canlıda denenmedi; tarayıcı confirm yerine panel içi uyarı
+- [Ürün isimleri](remaks-urun-isimleri.md) — Excel İsim sütunu, "Yok" sayfası, pivot, mağaza adlı dosya; şablon 2026-12-02 yüklendi
+- [Kullanıcılar ve Excel](remaks-kullanici-excel.md) — girişli panel, kullanıcı başına sayfa yetkisi, patron selamı, her Excel ortalı, kaldırılan sütunlar
+- [Kargo etiketi](remaks-etiket.md) — Trendyol/Hepsiburada/PttAVM servisleri, PttAVM barkod açma yazar; n11, İdefix, Pazarama, Koçtaş servisi yok
+- [Güvenlik](remaks-guvenlik.md) — Cloudflare taraması, sunucuya geçişte HTTPS zorunlu, yapılan düzeltmeler
+- [PttAVM](remaks-pttavm.md) — gönderime hazır = gonderilmis, kargodakinden ayrılamıyor, 2026-11-23'ten beri kapanmış; son tarih 3 iş günü
+- [Remaks ortak katman](remaks-ortak.md) — dört panel arası geçiş düğmesi, eşsiz çerez adları, DEVIR.md ve zip paketi; SaaS şimdilik yok
+- [Gönderilenler](remaks-gonderilenler.md) — son 30 gün kargoya verilenler; kargo/teslim saatinin pazaryerine göre kaynağı

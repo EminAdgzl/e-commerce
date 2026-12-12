@@ -1,0 +1,122 @@
+✓  2 Kapaklı 3 Bölmeli Ayakkabılık: 7 kalem · sistem 950.09 TL · Excel 949.51 TL (+0%)
+✓  2 Kapaklı 4 Raflı Ayakkabılık: 7 kalem · sistem 1239.19 TL · Excel 1238.43 TL (+0%)
+✓  Basic 2 Kapaklı 2 Bölmeli Ayakkabılık: 9 kalem · sistem 1041.44 TL · Excel 1040.90 TL (+0%) · 1 sabit
+✓  90 cm Tek Çekmece 2 Kapaklı Banyo Dolabı: 15 kalem · sistem 1347.27 TL · Excel 943.85 TL (+43%) · 1 sabit · desi 16.63
+✓  Aynalı Banyo Dolabı: 7 kalem · sistem 274.68 TL · Excel 230.58 TL (+19%)
+✓  Esila Makina Üstü Banyo Dolabı: 6 kalem · sistem 682.25 TL · Excel 572.72 TL (+19%)
+✓  Life Aynalı Banyo Dolabı: 9 kalem · sistem 1014.60 TL · Excel 763.00 TL (+33%) · 1 sabit · desi 11.63
+✓  Makina Üstü Kapaklı Banyo Dolabı: 7 kalem · sistem 689.47 TL · Excel 579.16 TL (+19%) · 5 sabit
+✓  Balneo Aynalı Banyo Dolabı: 9 kalem · sistem 1218.49 TL · Excel 926.50 TL (+32%) · 1 sabit · desi 11.63
+✓  Solvo Çamaşır Makinesi Dolabı: 5 kalem · sistem 378.84 TL · Excel 318.03 TL (+19%)
+✓  Sundra Çamaşır Makinesi Dolabı: 3 kalem · sistem 272.41 TL · Excel 192.40 TL (+42%) · desi 12.03
+✓  Terek Dekoratif Duvar Rafı: 9 kalem · sistem 496.27 TL · Excel 349.27 TL (+42%) · 1 sabit · desi 7.44
+✓  3'lü Duvar Rafı: 7 kalem · sistem 246.82 TL · Excel 186.84 TL (+32%) · 1 sabit · desi 2.52
+✓  Pratik 3 Raflı Elbise Dolabı: 7 kalem · sistem 1446.26 TL · Excel 1445.31 TL (+0%)
+✓  Moda Açık Elbise Dolabı: 6 kalem · sistem 897.66 TL · Excel 897.39 TL (+0%) · 2 sabit
+✓  Tarz Açık Elbise Dolabı: 6 kalem · sistem 842.94 TL · Excel 842.64 TL (+0%) · 2 sabit
+✓  Still Ayaklı Elbise Askısı: 4 kalem · sistem 448.04 TL · Excel 447.89 TL (+0%) · 1 sabit
+✓  Jüpiter Raflı Konfeksiyon Askısı: 7 kalem · sistem 1801.73 TL · Excel 1801.10 TL (+0%) · 1 sabit
+✓  Plastik Ayaklı Metal Konfeksiyon Askısı: 3 kalem · sistem 279.98 TL · Excel 223.99 TL (+25%) · 2 sabit
+✓  Vega Portmanto: 9 kalem · sistem 619.49 TL · Excel 495.36 TL (+25%) · 3 sabit
+✓  Hook Aynalı Vestiyer Portmanto: 8 kalem · sistem 815.86 TL · Excel 815.65 TL (+0%)
+✓  Plus Aynalı Vestiyer Ayakkabılık: 9 kalem · sistem 1041.44 TL · Excel 874.36 TL (+19%) · 1 sabit
+✓  Royal Vestiyer Ayakkabılık Portmanto: 9 kalem · sistem 1041.44 TL · Excel 874.36 TL (+19%) · 1 sabit
+✓  Rose Vestiyer Duvar Askısı: 4 kalem · sistem 303.51 TL · Excel 254.83 TL (+19%)
+✓  Queen Aynalı Vestiyer Ayakkabılık: 4 kalem · sistem 1100.27 TL · Excel 1100.27 TL (+0%) · 1 sabit
+✓  Ada Portmanto: 9 kalem · sistem 1312.65 TL · Excel 1302.38 TL (+1%) · desi 20.95
+✓  Alaçatı Portmanto: 9 kalem · sistem 1329.63 TL · Excel 1319.52 TL (+1%) · 1 sabit · desi 20.95
+✓  Foça Portmanto: 10 kalem · sistem 1419.63 TL · Excel 1409.63 TL (+1%) · 2 sabit · desi 20.95
+✓  Selçuk Portmanto: 9 kalem · sistem 1329.91 TL · Excel 1319.63 TL (+1%) · desi 20.95
+✓  Urla Portmanto: 10 kalem · sistem 1389.63 TL · Excel 1379.63 TL (+1%) · 2 sabit · desi 20.95
+✓  Yalı Portmanto: 10 kalem · sistem 1359.63 TL · Excel 1349.63 TL (+1%) · 2 sabit · desi 20.95
+✓  Çeşme Portmanto: 10 kalem · sistem 1419.63 TL · Excel 1409.63 TL (+1%) · 2 sabit · desi 20.95
+✓  Şirince Portmanto: 10 kalem · sistem 1449.91 TL · Excel 1439.63 TL (+1%) · 1 sabit · desi 20.95
+✓  Akasya Portmanto Takımı: 12 kalem · sistem 2082.24 TL · Excel 2117.17 TL (-2%) · 1 sabit · desi 23.24
+✓  Defne Portmanto Takımı: 17 kalem · sistem 1464.58 TL · Excel 1463.97 TL (+0%) · 2 sabit · desi 12.03
+✓  Manolya Portmanto Takımı: 16 kalem · sistem 1404.58 TL · Excel 1403.84 TL (+0%) · 1 sabit · desi 12.03
+✓  Menekşe Portmanto Takımı: 17 kalem · sistem 1494.58 TL · Excel 1493.97 TL (+0%) · 2 sabit · desi 12.03
+✓  Nilüfer Portmanto Takımı: 24 kalem · sistem 3796.00 TL · Excel 2515.02 TL (+51%) · 1 sabit · desi 23.24+21.38
+✓  Orkide Vestiyer Portmanto Takımı: 5 kalem · sistem 739.50 TL · Excel 754.82 TL (-2%) · desi 13.14
+✓  Papatya Portmanto Takımı: 12 kalem · sistem 2082.24 TL · Excel 2179.67 TL (-4%) · 1 sabit · desi 23.24
+✓  Yonca Portmanto Takımı: 16 kalem · sistem 1404.58 TL · Excel 1403.97 TL (+0%) · 1 sabit · desi 12.03
+✓  10 Raflı Kitaplık: 6 kalem · sistem 902.58 TL · Excel 929.58 TL (-3%) · desi 12.12
+✓  3 Raflı Metal Kitaplık: 7 kalem · sistem 495.90 TL · Excel 464.41 TL (+7%) · 1 sabit · desi 20.95
+✓  4 Raflı Metal Kitaplık: 7 kalem · sistem 648.82 TL · Excel 641.03 TL (+1%) · 1 sabit · desi 20.95
+✓  5 Raflı Metal Kitaplık 160 cm: 7 kalem · sistem 789.55 TL · Excel 789.16 TL (+0%) · desi 19.48
+✓  5 Raflı Metal Kitaplık: 7 kalem · sistem 789.55 TL · Excel 789.16 TL (+0%) · desi 19.48
+✓  5 Raflı Metal Dar Kitaplık: 4 kalem · sistem 398.83 TL · Excel 398.28 TL (+0%)
+✓  5 Raflı Metal Large Kitaplık: 7 kalem · sistem 852.92 TL · Excel 852.55 TL (+0%) · 1 sabit
+✓  Lilly 6 Raflı Kitaplık: 5 kalem · sistem 900.45 TL · Excel 879.00 TL (+2%) · desi 20.95
+✓  XL 6 Raflı Kitaplık: 5 kalem · sistem 1102.50 TL · Excel 1080.91 TL (+2%) · desi 20.95
+✓  Sirena 2 Raflı Asimetrik Kitaplık: 5 kalem · sistem 543.32 TL · Excel 542.98 TL (+0%) · desi 12.37
+✓  Mano 3 Raflı Asimetrik Kitaplık: 5 kalem · sistem 753.24 TL · Excel 752.77 TL (+0%) · desi 12.37
+✓  Kadu 4 Raflı Asimetrik Kitaplık: 5 kalem · sistem 964.08 TL · Excel 963.46 TL (+0%) · desi 13.27
+✓  Lione 5 Raflı Asimetrik Kitaplık: 5 kalem · sistem 1177.45 TL · Excel 1176.69 TL (+0%) · desi 16.58
+✓  Datça 3 Raflı Metal Köşe Raf: 4 kalem · sistem 134.35 TL · Excel 134.34 TL (+0%) · 2 sabit
+✓  Datça 4 Raflı Metal Köşe Raf: 5 kalem · sistem 265.77 TL · Excel 265.77 TL (+0%) · 3 sabit
+✓  Datça 5 Raflı Metal Köşe Raf: 4 kalem · sistem 91.34 TL · Excel 91.31 TL (+0%) · 2 sabit
+✓  Datça 6 Raflı Metal Köşe Raf (180 cm): 6 kalem · sistem 177.47 TL · Excel 177.54 TL (-0%) · 4 sabit
+✓  Deniz 5 Raf 2 Kapaklı Kitaplık: 8 kalem · sistem 1464.66 TL · Excel 1476.50 TL (-1%) · desi 30.35
+✓  Lina 5 Raf 2 Kapaklı Kitaplık: 8 kalem · sistem 1421.19 TL · Excel 1446.94 TL (-2%) · desi 21.38
+✓  Moli 5 Raf 4 Kapaklı Kitaplık: 8 kalem · sistem 1692.72 TL · Excel 1718.28 TL (-1%) · desi 21.38
+✓  Segara 5 Raf 3 Kapaklı Kitaplık: 8 kalem · sistem 1545.85 TL · Excel 1571.45 TL (-2%) · desi 21.38
+✓  Dilek Kitaplık: 6 kalem · sistem 1218.52 TL · Excel 1291.03 TL (-6%) · desi 11.74
+✓  Hibrit 12 Raflı Metal Kitaplık: 8 kalem · sistem 1076.43 TL · Excel 1075.99 TL (+0%) · 2 sabit
+✓  Voya 8 Raflı Zikzak Kitaplık: 5 kalem · sistem 710.83 TL · Excel 710.42 TL (+0%) · desi 11.46
+✓  Arzu Çalışma Masası: 6 kalem · sistem 1010.00 TL · Excel 1009.48 TL (+0%)
+✓  Ram Bilgisayar Masası: 7 kalem · sistem 1100.94 TL · Excel 924.16 TL (+19%)
+✓  Tower Bilgisayar Masası: 9 kalem · sistem 1255.95 TL · Excel 1255.08 TL (+0%)
+✓  Small Çalışma Masası: 5 kalem · sistem 426.57 TL · Excel 432.57 TL (-1%) · 1 sabit
+✓  Bilgisayar Laptop Masası: 6 kalem · sistem 882.48 TL · Excel 881.84 TL (+0%)
+✓  Elit Metal Ayaklı Komodin: 7 kalem · sistem 346.14 TL · Excel 255.00 TL (+36%) · 1 sabit · desi 3.72
+✓  Komot Trend Komodin: 13 kalem · sistem 540.99 TL · Excel 377.09 TL (+43%) · 1 sabit · desi 14.22
+✓  Retro Komodin: 7 kalem · sistem 361.99 TL · Excel 270.85 TL (+34%) · 1 sabit · desi 3.72
+✓  Akyaka Kahve Köşesi Mutfak Bangosu: 9 kalem · sistem 1309.31 TL · Excel 1099.24 TL (+19%) · 2 sabit
+✓  Selimiye Kahve Köşesi Mutfak Standı: 9 kalem · sistem 709.95 TL · Excel 596.04 TL (+19%) · 1 sabit
+✓  Heybeli Kahve Köşesi Mutfak Standı: 8 kalem · sistem 555.73 TL · Excel 466.57 TL (+19%)
+✓  90 cm Kahve Köşesi Dolabı: 10 kalem · sistem 1613.11 TL · Excel 1612.22 TL (+0%) · 1 sabit
+✓  Elit Londra Orta Sehpa: 6 kalem · sistem 310.88 TL · Excel 308.00 TL (+1%) · 2 sabit · desi 9.86
+✓  Elit Orta Sehpa: 6 kalem · sistem 337.96 TL · Excel 258.90 TL (+31%) · 1 sabit · desi 9.86
+✓  Elit Paris Orta Sehpa: 6 kalem · sistem 398.49 TL · Excel 395.61 TL (+1%) · 2 sabit · desi 9.86
+✓  Elit Roma Orta Sehpa: 6 kalem · sistem 311.49 TL · Excel 308.61 TL (+1%) · 2 sabit · desi 9.86
+✓  Elit İstanbul Orta Sehpa: 6 kalem · sistem 268.14 TL · Excel 265.26 TL (+1%) · 2 sabit · desi 9.86
+✓  Londra Orta Sehpa: 6 kalem · sistem 332.47 TL · Excel 329.59 TL (+1%) · 2 sabit · desi 9.86
+✓  Paris Orta Sehpa: 6 kalem · sistem 418.12 TL · Excel 415.24 TL (+1%) · 2 sabit · desi 9.86
+✓  Roma Orta Sehpa: 6 kalem · sistem 334.62 TL · Excel 331.74 TL (+1%) · 2 sabit · desi 9.86
+✓  İstanbul Orta Sehpa: 6 kalem · sistem 311.77 TL · Excel 308.89 TL (+1%) · 2 sabit · desi 9.86
+✓  Londra Metal Ayaklı Orta Sehpa: 6 kalem · sistem 311.72 TL · Excel 308.84 TL (+1%) · 2 sabit · desi 9.86
+✓  İstanbul Metal Ayaklı Orta Sehpa: 6 kalem · sistem 292.62 TL · Excel 289.74 TL (+1%) · 2 sabit · desi 9.86
+✓  Yakamoz Metal Ayaklı Orta Sehpa: 6 kalem · sistem 432.06 TL · Excel 307.35 TL (+41%) · 1 sabit · desi 9.86
+✓  Barcelona Fiskos Yan Sehpa: 6 kalem · sistem 249.42 TL · Excel 196.31 TL (+27%) · 1 sabit · desi 8.93
+✓  Bayrak 3'lü Zigon Sehpa: 8 kalem · sistem 706.44 TL · Excel 582.83 TL (+21%) · 3 sabit · desi 9.46
+✓  Bayrak Metal Ayaklı 3'lü Zigon Sehpa: 6 kalem · sistem 604.89 TL · Excel 481.28 TL (+26%) · 1 sabit · desi 9.46
+✓  Elit 3'lü Yuvarlak Zigon Sehpa: 8 kalem · sistem 475.76 TL · Excel 377.76 TL (+26%) · 3 sabit · desi 8.93
+✓  Elit 3'lü Üçgen Zigon Sehpa: 8 kalem · sistem 392.13 TL · Excel 389.58 TL (+1%) · 4 sabit · desi 8.93
+✓  Kare Metal Ayaklı 3'lü Zigon Sehpa: 6 kalem · sistem 454.17 TL · Excel 451.22 TL (+1%) · 2 sabit · desi 9.46
+✓  Moon 3'lü Zigon Sehpa: 8 kalem · sistem 606.66 TL · Excel 488.39 TL (+24%) · 3 sabit · desi 9.46
+✓  Moon Metal Ayaklı 3'lü Zigon Sehpa: 6 kalem · sistem 590.74 TL · Excel 472.47 TL (+25%) · 1 sabit · desi 9.46
+✓  Retro 3'lü Zigon Sehpa: 8 kalem · sistem 535.98 TL · Excel 443.47 TL (+21%) · 3 sabit · desi 8.93
+✓  Retro 3'lü Üçgen Zigon Sehpa: 8 kalem · sistem 558.49 TL · Excel 457.34 TL (+22%) · 3 sabit · desi 8.93
+✓  Yuvarlak Metal Ayaklı 3'lü Zigon Sehpa: 6 kalem · sistem 538.22 TL · Excel 439.82 TL (+22%) · 1 sabit · desi 9.46
+✓  Üçgen Metal Ayaklı 3'lü Zigon Sehpa: 6 kalem · sistem 546.52 TL · Excel 444.97 TL (+23%) · 1 sabit · desi 9.46
+✓  Elit TV Sehpası: 6 kalem · sistem 696.02 TL · Excel 560.78 TL (+24%) · 1 sabit · desi 20.95
+✓  Jolie 120 cm Metal TV Sehpası: 9 kalem · sistem 914.09 TL · Excel 913.80 TL (+0%)
+✓  Meryem TV Sehpası: 9 kalem · sistem 777.38 TL · Excel 652.57 TL (+19%)
+✓  Retro TV Sehpası: 5 kalem · sistem 472.40 TL · Excel 396.64 TL (+19%) · 1 sabit · desi 5.64
+✓  Bambi Çocuk Aktivite Masası (2 Sandalyeli): 6 kalem · sistem 725.41 TL · Excel 595.68 TL (+22%) · 1 sabit · desi 7+7
+✓  Buğlem Çocuk Aktivite Masası (1 Sandalyeli): 6 kalem · sistem 490.84 TL · Excel 403.07 TL (+22%) · 1 sabit · desi 7+7
+✓  Panda Çocuk Aktivite Masası (1 Sandalyeli): 6 kalem · sistem 473.09 TL · Excel 393.89 TL (+20%) · 1 sabit
+✓  Yuvarlak Çocuk Aktivite Masası (3 Sandalyeli): 6 kalem · sistem 790.33 TL · Excel 631.95 TL (+25%) · 1 sabit
+✓  4 Sepetli Oyuncak Dolabı: 7 kalem · sistem 862.44 TL · Excel 687.86 TL (+25%) · 1 sabit · desi 12.03
+✓  6 Sepetli Oyuncak Dolabı: 6 kalem · sistem 902.26 TL · Excel 721.60 TL (+25%) · 4 sabit · desi 12.03
+✓  8 Sepetli Oyuncak Dolabı: 6 kalem · sistem 1149.85 TL · Excel 924.10 TL (+24%) · 4 sabit · desi 23.24
+✓  9 Sepetli Oyuncak Dolabı: 6 kalem · sistem 1249.77 TL · Excel 1013.20 TL (+23%) · 1 sabit · desi 12.03
+✓  Feline 10 Sepetli Oyuncak Dolabı: 9 kalem · sistem 1963.28 TL · Excel 1963.28 TL (+0%) · 7 sabit
+✓  Feline 5 Sepetli Oyuncak Dolabı: 8 kalem · sistem 1043.79 TL · Excel 1048.72 TL (-0%) · 2 sabit · desi 20.95
+✓  Sinous 9 Sepetli Oyuncak Dolabı: 11 kalem · sistem 3339.66 TL · Excel 3319.45 TL (+1%) · 7 sabit
+✓  110 cm 2 Kapaklı Çok Amaçlı Dolap: 8 kalem · sistem 1490.16 TL · Excel 1513.15 TL (-2%)
+✓  8 Raflı Çok Amaçlı Dolap: 11 kalem · sistem 2422.65 TL · Excel 1790.39 TL (+35%) · 1 sabit · desi 16.46+13.49
+✓  Efes 8 Raflı 2 Kapaklı Çok Amaçlı Dolap: 8 kalem · sistem 1558.19 TL · Excel 1576.54 TL (-1%) · 2 sabit · desi 21.38
+✓  Konak 6 Raflı Tek Kapaklı Çok Amaçlı Dolap: 8 kalem · sistem 1511.80 TL · Excel 1530.08 TL (-1%) · 2 sabit · desi 21.38
+✓  Çok Amaçlı Set Altı Dolap: 7 kalem · sistem 1214.17 TL · Excel 1019.33 TL (+19%)
+UYGULANDI: 121 ürüne reçete, 0 ürün zaten doluydu.

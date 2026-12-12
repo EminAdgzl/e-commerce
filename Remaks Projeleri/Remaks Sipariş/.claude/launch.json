@@ -1,0 +1,34 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "panel",
+      "runtimeExecutable": "C:\\Program Files\\nodejs\\node.exe",
+      "runtimeArgs": [
+        "server/main.ts"
+      ],
+      "port": 4310
+    },
+    {
+      "name": "panel-demo",
+      "runtimeExecutable": "C:\\Program Files\\nodejs\\node.exe",
+      "runtimeArgs": [
+        "server/main.ts",
+        "--demo"
+      ],
+      "port": 4310
+    },
+    {
+      "name": "panel-demo-yan",
+      "runtimeExecutable": "C:\\Program Files\\nodejs\\node.exe",
+      "runtimeArgs": [
+        "server/main.ts",
+        "--demo"
+      ],
+      "env": {
+        "PORT": "4320"
+      },
+      "port": 4320
+    }
+  ]
+}

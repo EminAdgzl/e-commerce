@@ -1,0 +1,1 @@
+- [Remaks maliyet projesi](remaks-maliyet-projesi.md) — kapsam, pazaryerleri, KDV %10, yerel→VDS, Türkçe çalışma

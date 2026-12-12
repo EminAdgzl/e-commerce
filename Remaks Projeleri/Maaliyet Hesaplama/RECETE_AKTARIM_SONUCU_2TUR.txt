@@ -1,0 +1,184 @@
+=  2 Kapaklı 3 Bölmeli Ayakkabılık: zaten reçetesi var, dokunulmadı
+=  2 Kapaklı 4 Raflı Ayakkabılık: zaten reçetesi var, dokunulmadı
+=  Basic 2 Kapaklı 2 Bölmeli Ayakkabılık: zaten reçetesi var, dokunulmadı
+=  90 cm Tek Çekmece 2 Kapaklı Banyo Dolabı: zaten reçetesi var, dokunulmadı
+=  Aynalı Banyo Dolabı: zaten reçetesi var, dokunulmadı
+=  Esila Makina Üstü Banyo Dolabı: zaten reçetesi var, dokunulmadı
+=  Life Aynalı Banyo Dolabı: zaten reçetesi var, dokunulmadı
+=  Makina Üstü Kapaklı Banyo Dolabı: zaten reçetesi var, dokunulmadı
+=  Balneo Aynalı Banyo Dolabı: zaten reçetesi var, dokunulmadı
+=  Solvo Çamaşır Makinesi Dolabı: zaten reçetesi var, dokunulmadı
+=  Sundra Çamaşır Makinesi Dolabı: zaten reçetesi var, dokunulmadı
+=  Terek Dekoratif Duvar Rafı: zaten reçetesi var, dokunulmadı
+=  3'lü Duvar Rafı: zaten reçetesi var, dokunulmadı
+=  Pratik 3 Raflı Elbise Dolabı: zaten reçetesi var, dokunulmadı
+=  Moda Açık Elbise Dolabı: zaten reçetesi var, dokunulmadı
+=  Tarz Açık Elbise Dolabı: zaten reçetesi var, dokunulmadı
+=  Still Ayaklı Elbise Askısı: zaten reçetesi var, dokunulmadı
+=  Jüpiter Raflı Konfeksiyon Askısı: zaten reçetesi var, dokunulmadı
+=  Plastik Ayaklı Metal Konfeksiyon Askısı: zaten reçetesi var, dokunulmadı
+=  Vega Portmanto: zaten reçetesi var, dokunulmadı
+=  Hook Aynalı Vestiyer Portmanto: zaten reçetesi var, dokunulmadı
+=  Plus Aynalı Vestiyer Ayakkabılık: zaten reçetesi var, dokunulmadı
+=  Royal Vestiyer Ayakkabılık Portmanto: zaten reçetesi var, dokunulmadı
+=  Rose Vestiyer Duvar Askısı: zaten reçetesi var, dokunulmadı
+=  Queen Aynalı Vestiyer Ayakkabılık: zaten reçetesi var, dokunulmadı
+✓  Crown Vestiyer Ayakkabılık Portmanto: 26 kalem · sistem 3200.26 TL · Excel 2767.39 TL (+16%) · 6 sabit · desi 16.46+13.49
+=  Ada Portmanto: zaten reçetesi var, dokunulmadı
+=  Alaçatı Portmanto: zaten reçetesi var, dokunulmadı
+=  Foça Portmanto: zaten reçetesi var, dokunulmadı
+=  Selçuk Portmanto: zaten reçetesi var, dokunulmadı
+=  Urla Portmanto: zaten reçetesi var, dokunulmadı
+=  Yalı Portmanto: zaten reçetesi var, dokunulmadı
+=  Çeşme Portmanto: zaten reçetesi var, dokunulmadı
+=  Şirince Portmanto: zaten reçetesi var, dokunulmadı
+=  Akasya Portmanto Takımı: zaten reçetesi var, dokunulmadı
+=  Defne Portmanto Takımı: zaten reçetesi var, dokunulmadı
+=  Manolya Portmanto Takımı: zaten reçetesi var, dokunulmadı
+=  Menekşe Portmanto Takımı: zaten reçetesi var, dokunulmadı
+=  Nilüfer Portmanto Takımı: zaten reçetesi var, dokunulmadı
+=  Orkide Vestiyer Portmanto Takımı: zaten reçetesi var, dokunulmadı
+=  Papatya Portmanto Takımı: zaten reçetesi var, dokunulmadı
+=  Yonca Portmanto Takımı: zaten reçetesi var, dokunulmadı
+=  10 Raflı Kitaplık: zaten reçetesi var, dokunulmadı
+=  3 Raflı Metal Kitaplık: zaten reçetesi var, dokunulmadı
+=  4 Raflı Metal Kitaplık: zaten reçetesi var, dokunulmadı
+=  5 Raflı Metal Kitaplık 160 cm: zaten reçetesi var, dokunulmadı
+=  5 Raflı Metal Kitaplık: zaten reçetesi var, dokunulmadı
+=  5 Raflı Metal Dar Kitaplık: zaten reçetesi var, dokunulmadı
+=  5 Raflı Metal Large Kitaplık: zaten reçetesi var, dokunulmadı
+=  Lilly 6 Raflı Kitaplık: zaten reçetesi var, dokunulmadı
+=  XL 6 Raflı Kitaplık: zaten reçetesi var, dokunulmadı
+=  Sirena 2 Raflı Asimetrik Kitaplık: zaten reçetesi var, dokunulmadı
+=  Mano 3 Raflı Asimetrik Kitaplık: zaten reçetesi var, dokunulmadı
+=  Kadu 4 Raflı Asimetrik Kitaplık: zaten reçetesi var, dokunulmadı
+=  Lione 5 Raflı Asimetrik Kitaplık: zaten reçetesi var, dokunulmadı
+=  Datça 3 Raflı Metal Köşe Raf: zaten reçetesi var, dokunulmadı
+=  Datça 4 Raflı Metal Köşe Raf: zaten reçetesi var, dokunulmadı
+=  Datça 5 Raflı Metal Köşe Raf: zaten reçetesi var, dokunulmadı
+=  Datça 6 Raflı Metal Köşe Raf (180 cm): zaten reçetesi var, dokunulmadı
+=  Deniz 5 Raf 2 Kapaklı Kitaplık: zaten reçetesi var, dokunulmadı
+=  Lina 5 Raf 2 Kapaklı Kitaplık: zaten reçetesi var, dokunulmadı
+=  Moli 5 Raf 4 Kapaklı Kitaplık: zaten reçetesi var, dokunulmadı
+=  Segara 5 Raf 3 Kapaklı Kitaplık: zaten reçetesi var, dokunulmadı
+=  Dilek Kitaplık: zaten reçetesi var, dokunulmadı
+=  Hibrit 12 Raflı Metal Kitaplık: zaten reçetesi var, dokunulmadı
+=  Voya 8 Raflı Zikzak Kitaplık: zaten reçetesi var, dokunulmadı
+=  Arzu Çalışma Masası: zaten reçetesi var, dokunulmadı
+=  Ram Bilgisayar Masası: zaten reçetesi var, dokunulmadı
+=  Tower Bilgisayar Masası: zaten reçetesi var, dokunulmadı
+=  Small Çalışma Masası: zaten reçetesi var, dokunulmadı
+=  Bilgisayar Laptop Masası: zaten reçetesi var, dokunulmadı
+=  Elit Metal Ayaklı Komodin: zaten reçetesi var, dokunulmadı
+=  Komot Trend Komodin: zaten reçetesi var, dokunulmadı
+=  Retro Komodin: zaten reçetesi var, dokunulmadı
+=  Akyaka Kahve Köşesi Mutfak Bangosu: zaten reçetesi var, dokunulmadı
+=  Selimiye Kahve Köşesi Mutfak Standı: zaten reçetesi var, dokunulmadı
+=  Heybeli Kahve Köşesi Mutfak Standı: zaten reçetesi var, dokunulmadı
+=  90 cm Kahve Köşesi Dolabı: zaten reçetesi var, dokunulmadı
+=  Elit Londra Orta Sehpa: zaten reçetesi var, dokunulmadı
+=  Elit Orta Sehpa: zaten reçetesi var, dokunulmadı
+=  Elit Paris Orta Sehpa: zaten reçetesi var, dokunulmadı
+=  Elit Roma Orta Sehpa: zaten reçetesi var, dokunulmadı
+=  Elit İstanbul Orta Sehpa: zaten reçetesi var, dokunulmadı
+=  Londra Orta Sehpa: zaten reçetesi var, dokunulmadı
+=  Paris Orta Sehpa: zaten reçetesi var, dokunulmadı
+=  Roma Orta Sehpa: zaten reçetesi var, dokunulmadı
+=  İstanbul Orta Sehpa: zaten reçetesi var, dokunulmadı
+=  Londra Metal Ayaklı Orta Sehpa: zaten reçetesi var, dokunulmadı
+=  İstanbul Metal Ayaklı Orta Sehpa: zaten reçetesi var, dokunulmadı
+=  Yakamoz Metal Ayaklı Orta Sehpa: zaten reçetesi var, dokunulmadı
+=  Barcelona Fiskos Yan Sehpa: zaten reçetesi var, dokunulmadı
+=  Bayrak 3'lü Zigon Sehpa: zaten reçetesi var, dokunulmadı
+=  Bayrak Metal Ayaklı 3'lü Zigon Sehpa: zaten reçetesi var, dokunulmadı
+=  Elit 3'lü Yuvarlak Zigon Sehpa: zaten reçetesi var, dokunulmadı
+=  Elit 3'lü Üçgen Zigon Sehpa: zaten reçetesi var, dokunulmadı
+=  Kare Metal Ayaklı 3'lü Zigon Sehpa: zaten reçetesi var, dokunulmadı
+=  Moon 3'lü Zigon Sehpa: zaten reçetesi var, dokunulmadı
+=  Moon Metal Ayaklı 3'lü Zigon Sehpa: zaten reçetesi var, dokunulmadı
+=  Retro 3'lü Zigon Sehpa: zaten reçetesi var, dokunulmadı
+=  Retro 3'lü Üçgen Zigon Sehpa: zaten reçetesi var, dokunulmadı
+=  Yuvarlak Metal Ayaklı 3'lü Zigon Sehpa: zaten reçetesi var, dokunulmadı
+=  Üçgen Metal Ayaklı 3'lü Zigon Sehpa: zaten reçetesi var, dokunulmadı
+=  Elit TV Sehpası: zaten reçetesi var, dokunulmadı
+=  Jolie 120 cm Metal TV Sehpası: zaten reçetesi var, dokunulmadı
+=  Meryem TV Sehpası: zaten reçetesi var, dokunulmadı
+=  Retro TV Sehpası: zaten reçetesi var, dokunulmadı
+=  Bambi Çocuk Aktivite Masası (2 Sandalyeli): zaten reçetesi var, dokunulmadı
+=  Buğlem Çocuk Aktivite Masası (1 Sandalyeli): zaten reçetesi var, dokunulmadı
+=  Panda Çocuk Aktivite Masası (1 Sandalyeli): zaten reçetesi var, dokunulmadı
+=  Yuvarlak Çocuk Aktivite Masası (3 Sandalyeli): zaten reçetesi var, dokunulmadı
+=  4 Sepetli Oyuncak Dolabı: zaten reçetesi var, dokunulmadı
+=  6 Sepetli Oyuncak Dolabı: zaten reçetesi var, dokunulmadı
+=  8 Sepetli Oyuncak Dolabı: zaten reçetesi var, dokunulmadı
+=  9 Sepetli Oyuncak Dolabı: zaten reçetesi var, dokunulmadı
+=  Feline 10 Sepetli Oyuncak Dolabı: zaten reçetesi var, dokunulmadı
+=  Feline 5 Sepetli Oyuncak Dolabı: zaten reçetesi var, dokunulmadı
+=  Sinous 9 Sepetli Oyuncak Dolabı: zaten reçetesi var, dokunulmadı
+=  110 cm 2 Kapaklı Çok Amaçlı Dolap: zaten reçetesi var, dokunulmadı
+=  8 Raflı Çok Amaçlı Dolap: zaten reçetesi var, dokunulmadı
+=  Efes 8 Raflı 2 Kapaklı Çok Amaçlı Dolap: zaten reçetesi var, dokunulmadı
+=  Konak 6 Raflı Tek Kapaklı Çok Amaçlı Dolap: zaten reçetesi var, dokunulmadı
+=  Çok Amaçlı Set Altı Dolap: zaten reçetesi var, dokunulmadı
+✓  Large 5 Raflı Kitaplık: 7 kalem · sistem 852.92 TL · Excel 852.55 TL (+0%) · 1 sabit
+✓  15 Raflı Kitaplık: 6 kalem · sistem 1870.55 TL · Excel 0.00 TL
+✓  Elit Yan Sehpa: 2 kalem · sistem 163.01 TL · Excel 0.00 TL
+✓  Retro Yan Sehpa: 2 kalem · sistem 163.01 TL · Excel 0.00 TL
+≈  Neptün Retro Komodin: 6 kalem · sistem 395.14 TL · Excel 392.15 TL (+1%) · 2 sabit · desi 9.46
+≈  Deniz Plus Kitaplık: 9 kalem · sistem 2418.86 TL · Excel 1712.95 TL (+41%)
+≈  Lilly Plus Kitaplık: 9 kalem · sistem 2352.80 TL · Excel 1666.15 TL (+41%)
+≈  Zen Kitaplık: 9 kalem · sistem 2773.29 TL · Excel 1977.98 TL (+40%)
+≈  Belek 2 Raflı Asimetrik Kitaplık: 5 kalem · sistem 543.32 TL · Excel 542.98 TL (+0%) · desi 12.37
+≈  Gizmo 5 Raflı Geniş Metalli Kitaplık: 7 kalem · sistem 852.92 TL · Excel 852.55 TL (+0%) · 1 sabit
+≈  4 Raflı Kitaplık: 5 kalem · sistem 590.07 TL · Excel 563.65 TL (+5%) · desi 20.95
+≈  Lilly 12 Raflı Kitaplık: 7 kalem · sistem 1112.79 TL · Excel 719.06 TL (+55%) · desi 12.02
+≈  Lilly 18 Raflı Kitaplık: 8 kalem · sistem 1311.55 TL · Excel 834.79 TL (+57%) · desi 13.47
+≈  XXL 12 Raflı 180 cm Kitaplık: 8 kalem · sistem 1311.55 TL · Excel 834.79 TL (+57%) · desi 13.47
+≈  Aynalı Kapaklı Çamaşır Makinesi Dolabı: 7 kalem · sistem 702.65 TL · Excel 590.22 TL (+19%) · 5 sabit
+≈  Çamaşır Makinesi Üstü Banyo Dolabı: 7 kalem · sistem 738.76 TL · Excel 504.82 TL (+46%)
+≈  Çamaşır Makinesi Üstü 2 Raflı Düzenleyici: 9 kalem · sistem 618.93 TL · Excel 519.67 TL (+19%)
+≈  Helena 2 Raflı Çamaşır Makinesi Dolabı: 9 kalem · sistem 618.93 TL · Excel 519.67 TL (+19%)
+≈  Çamaşır Makinesi Üstü Rafsız Düzenleyici: 5 kalem · sistem 333.20 TL · Excel 279.76 TL (+19%)
+≈  Çamaşır Makinesi Üstü Düzenleyici ve Koruyucu: 5 kalem · sistem 333.20 TL · Excel 279.76 TL (+19%)
+≈  Saroz Çamaşır Makinesi Üstü Raf: 5 kalem · sistem 333.20 TL · Excel 279.76 TL (+19%)
+≈  Sophia Çamaşır Makinesi Üstü Raf: 5 kalem · sistem 333.20 TL · Excel 279.76 TL (+19%)
+≈  Çok Amaçlı Rafsız Çamaşır Makinesi Dolabı: 6 kalem · sistem 608.17 TL · Excel 510.61 TL (+19%)
+≈  Selena Rafsız Çamaşır Makinesi Dolabı: 6 kalem · sistem 608.17 TL · Excel 510.61 TL (+19%)
+≈  Iboda 3 Raflı Çamaşır Makinesi Dolabı: 10 kalem · sistem 896.36 TL · Excel 752.58 TL (+19%)
+≈  Çamaşır Makinesi Üstü Çok Raflı Metal Dolap: 10 kalem · sistem 896.36 TL · Excel 752.58 TL (+19%)
+≈  Demre Kahve Köşesi Dolabı: 12 kalem · sistem 2024.08 TL · Excel 1699.21 TL (+19%) · 1 sabit
+≈  Barista Kahve Köşesi Dolabı: 12 kalem · sistem 2211.45 TL · Excel 1857.00 TL (+19%) · 8 sabit
+≈  Mocha Kahve Köşesi Dolabı: 11 kalem · sistem 1404.06 TL · Excel 1094.24 TL (+28%) · 1 sabit
+≈  Loya 120 cm Banyo Dolabı Üst Modülü: 8 kalem · sistem 1070.86 TL · Excel 869.30 TL (+23%) · desi 13.14
+≈  Santa 90 cm Banyo Dolabı Üst Modülü: 8 kalem · sistem 742.71 TL · Excel 623.47 TL (+19%)
+≈  Bole 90 cm Ofis Evrak Üst Modülü: 8 kalem · sistem 742.71 TL · Excel 623.47 TL (+19%)
+≈  Nora Ofis Evrak Üst Modülü: 8 kalem · sistem 742.71 TL · Excel 623.47 TL (+19%)
+≈  Besta 90 cm Set Altı Dolap: 19 kalem · sistem 1780.97 TL · Excel 756.91 TL (+135%) · 1 sabit
+≈  Balos Set Altı Dolap: 14 kalem · sistem 1588.49 TL · Excel 1108.96 TL (+43%) · 1 sabit · desi 22.76
+≈  Çok Amaçlı Mutfak Dolabı: 14 kalem · sistem 2362.96 TL · Excel 1643.06 TL (+44%) · 1 sabit · desi 26.12
+≈  Besta 90 cm Erzak Dolabı: 14 kalem · sistem 2145.72 TL · Excel 1480.58 TL (+45%) · 1 sabit · desi 23.6
+≈  Merano 120 cm Erzak Dolabı: 21 kalem · sistem 2959.79 TL · Excel 1236.29 TL (+139%)
+≈  Şelale Mutfak Dolabı: 10 kalem · sistem 1509.05 TL · Excel 985.73 TL (+53%) · 1 sabit · desi 21.38
+≈  2 Kapaklı Çok Amaçlı Kiler Dolabı: 14 kalem · sistem 1586.67 TL · Excel 674.88 TL (+135%) · 1 sabit
+≈  Fuga 2 Kapaklı Elbise Dolabı: 13 kalem · sistem 3800.26 TL · Excel 2691.45 TL (+41%)
+≈  Fuga 3 Kapaklı Elbise Dolabı: 16 kalem · sistem 4979.77 TL · Excel 3463.79 TL (+44%)
+≈  Bolive Duvara Monte Komodin: 11 kalem · sistem 808.43 TL · Excel 598.56 TL (+35%)
+≈  Sarmaşık Mutfak Masası: 6 kalem · sistem 901.45 TL · Excel 723.73 TL (+25%) · 1 sabit
+≈  Çocuk Aktivite Sandalyesi: 6 kalem · sistem 522.64 TL · Excel 421.84 TL (+24%) · 1 sabit · desi 7+7
+≈  Sinem TV Sehpası: 13 kalem · sistem 1057.19 TL · Excel 676.13 TL (+56%) · desi 13.14
+≈  Neoline 120 cm TV Ünitesi: 11 kalem · sistem 1572.30 TL · Excel 1074.53 TL (+46%) · desi 13.6
+≈  Dora Çalışma Masası: 8 kalem · sistem 560.59 TL · Excel 560.40 TL (+0%) · 4 sabit
+≈  Vira Metal Ayaklı Çalışma Masası: 7 kalem · sistem 1093.03 TL · Excel 917.58 TL (+19%)
+≈  Metal Raflı Çalışma Masası: 8 kalem · sistem 663.68 TL · Excel 643.72 TL (+3%) · 3 sabit
+≈  Lucca Raflı Çalışma Masası: 6 kalem · sistem 396.75 TL · Excel 335.58 TL (+18%) · 3 sabit
+≈  Plüton Portmanto: 9 kalem · sistem 1455.59 TL · Excel 1220.30 TL (+19%) · 5 sabit · desi 23.24
+≈  Verona Metalli Askılıklı Vestiyer: 9 kalem · sistem 1746.00 TL · Excel 1761.28 TL (-1%) · desi 23.24
+≈  Dekoratif Metal Ayaklı Askılık (170 cm): 5 kalem · sistem 720.81 TL · Excel 595.30 TL (+21%)
+≈  Ayaklı Askılık Vestiyer: 5 kalem · sistem 720.81 TL · Excel 595.30 TL (+21%)
+≈  Siyah Ayaklı Askılık: 5 kalem · sistem 720.81 TL · Excel 595.30 TL (+21%)
+≈  Loft Raflı Metal Ayaklı Askılık: 5 kalem · sistem 720.81 TL · Excel 595.30 TL (+21%)
+≈  Asvera Portatif Ayaklı Askılık: 6 kalem · sistem 583.46 TL · Excel 583.16 TL (+0%)
+≈  Porto Metal Ayaklı Yuvarlak Orta Sehpa: 3 kalem · sistem 164.65 TL · Excel 128.84 TL (+28%) · 1 sabit · desi 9.86
+≈  Pina Metalli İkili Yuvarlak Orta Sehpa: 6 kalem · sistem 304.86 TL · Excel 301.98 TL (+1%) · 2 sabit · desi 9.86
+≈  Bronte 3'lü Metal Zigon Sehpa: 3 kalem · sistem 237.85 TL · Excel 187.32 TL (+27%) · 1 sabit · desi 9.46
+UYGULANDI: 62 ürüne reçete, 121 ürün zaten doluydu.
